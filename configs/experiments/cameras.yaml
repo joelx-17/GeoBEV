@@ -1,0 +1,12 @@
+cameras:
+  - camera_id: CAM_01
+    enabled: true
+
+  - camera_id: CAM_02
+    enabled: true
+
+  - camera_id: CAM_03
+    enabled: true
+
+  - camera_id: CAM_04
+    enabled: true

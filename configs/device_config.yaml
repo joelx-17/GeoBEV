@@ -1,0 +1,7 @@
+# Device configuration
+device: auto
+
+# Options:
+# auto  - use GPU if available, otherwise CPU
+# cpu   - force CPU
+# 0     - use the first NVIDIA GPU
